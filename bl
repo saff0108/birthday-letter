@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Isteri Tercinta ❤️</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:20px;
+            background:linear-gradient(135deg,#ffe6eb,#fff5f7);
+            font-family:Georgia, serif;
+            color:#444;
+        }
+
+        .card{
+            max-width:800px;
+            margin:auto;
+            background:#fff;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,.1);
+        }
+
+        h1{
+            text-align:center;
+            color:#d6336c;
+        }
+
+        p{
+            line-height:1.9;
+            font-size:18px;
+        }
+
+        .signature{
+            margin-top:50px;
+            text-align:right;
+            font-weight:bold;
+            color:#d6336c;
+        }
+
+        .heart{
+            font-size:40px;
+            text-align:center;
+            animation:beat 1.5s infinite;
+        }
+
+        @keyframes beat{
+            0%,100%{transform:scale(1);}
+            50%{transform:scale(1.2);}
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>💌 Untuk Isteri Tercinta Dunia Akhirat 💌</h1>
+
+    <p>
+        Jika sayang sedang membaca surat ini, bermakna ada satu perkara
+        yang abg tak pandai nak ungkapkan dengan kata-kata setiap hari.
+    </p>
+
+    <p><strong>Selamat Hari Jadi, Sayang.</strong></p>
+
+    <p>
+        Maaf sebab abg bukan suami yang terbaik.<br>
+        Maaf sebab belum mampu menjadi suami yang soleh seperti yang sayang impikan.<br>
+        Maaf sebab tak menjadi suami idaman yang sentiasa tahu mengambil hati.<br>
+        Maaf kalau abg kurang sweet dan jarang meraikan hari-hari istimewa.<br>
+        Maaf kalau ada saat-saat sayang rasa tidak dihargai.<br>
+        Maaf kalau ada ketika sayang rasa tidak disayangi.
+    </p>
+
+    <p>
+        Hakikatnya, abg selalu berusaha menjadi lebih baik walaupun masih banyak kekurangan.
+    </p>
+
+    <p>
+        Terima kasih kerana sentiasa bersama mempertahankan keluarga kecil kita.
+        Terima kasih kerana sanggup susah dan senang bersama.
+        Terima kasih kerana melahirkan dua zuriat yang menjadi anugerah terbesar
+        dalam hidup kita, <strong>Husna dan Umar</strong>.
+    </p>
+
+    <p>
+        Anggaplah hadiah kecil ini sebagai tanda bahawa
+        <strong>abg sentiasa mengingati dan menghargai sayang.</strong>
+    </p>
+
+    <p>
+        Tetapi kasih sayang abg kepada sayang,
+        insya-Allah, sentiasa ada.
+    </p>
+
+    <p>
+        Terima kasih kerana menjadi teman hidup abg di dunia ini,
+        dan semoga Allah mengizinkan kita terus bersama hingga ke syurga.
+    </p>
+
+    <p style="text-align:center">
+        <strong>Happy Past & Future Birthday, Sayang.</strong>
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <div class="signature">
+        Daripada suamimu yang masih belajar menjadi suami dan ayah yang lebih baik,<br>
+        Abg ❤️
+    </div>
+
+</div>
+
+</body>
+</html>
